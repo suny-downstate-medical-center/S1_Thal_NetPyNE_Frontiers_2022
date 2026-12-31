@@ -95,7 +95,7 @@ VERBATIM
 #include "nrnran123.h"
 
 double nrn_random_pick(void* r);
-void* nrn_random_arg(int argpos);
+//void* nrn_random_arg(int argpos);
 
 ENDVERBATIM
 
@@ -342,7 +342,7 @@ VERBATIM
 #ifndef CORENEURON_BUILD
         /* first arg is direction (0 save, 1 restore), second is array*/
         /* if first arg is -1, fill xdir with the size of the array */
-        double *xdir, *xval, *hoc_pgetarg();
+        double *xdir, *xval; //*hoc_pgetarg();
         long nrn_get_random_sequence(void* r);
         void nrn_set_random_sequence(void* r, int val);
         xdir = hoc_pgetarg(1);

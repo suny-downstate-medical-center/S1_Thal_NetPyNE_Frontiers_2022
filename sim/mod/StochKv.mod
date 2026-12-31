@@ -123,7 +123,7 @@ VERBATIM
 
 #ifndef CORENEURON_BUILD
 double nrn_random_pick(void* r);
-void* nrn_random_arg(int argpos);
+//void* nrn_random_arg(int argpos);
 #endif
 
 ENDVERBATIM
@@ -460,7 +460,7 @@ VERBATIM
         // TODO: since N0,N1 are no longer state variables, they will need to be written using this callback
         //  provided that it is the version that supports multivalue writing
         /* first arg is direction (-1 get info, 0 save, 1 restore), second is value*/
-        double *xdir, *xval, *hoc_pgetarg();
+        double *xdir, *xval; //*hoc_pgetarg();
         long nrn_get_random_sequence(void* r);
         void nrn_set_random_sequence(void* r, int val);
         xdir = hoc_pgetarg(1);
